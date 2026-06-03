@@ -1,0 +1,12 @@
+{
+  "businessName": "홍길동 컨설팅",
+  "tagline": "10년 경험으로 당신의 문제를 해결합니다.",
+  "about": "현장 경험을 바탕으로 실질적인 솔루션을 제공합니다.",
+  "services": [
+    { "title": "기초 상담", "desc": "현황 파악 및 방향 설정", "duration": "1시간", "price": "50,000원" },
+    { "title": "심화 코칭", "desc": "4주 집중 코칭 프로그램", "duration": "4주", "price": "200,000원" },
+    { "title": "패키지", "desc": "맞춤형 전체 서비스 제공", "duration": "협의", "price": "협의" }
+  ],
+  "process": ["첫 상담", "진단·제안", "실행", "마무리"],
+  "contact": { "email": "your@email.com", "phone": "010-0000-0000", "kakao": "" }
+}
